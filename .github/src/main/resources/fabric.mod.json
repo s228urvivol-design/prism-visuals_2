@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "prismvisuals",
+  "version": "${version}",
+  "name": "Prism Visuals",
+  "description": "A client-side visual pack with animated custom hotbar, rounded inventory UI, smooth item transfers, and four original color themes.",
+  "authors": [
+    "Prism Visuals Team"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.prism.visuals.PrismVisualsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "prismvisuals.mixins.json"
+  ]
+}
